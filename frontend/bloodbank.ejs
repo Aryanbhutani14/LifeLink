@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blood Bank Inventory - LifeLink</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/bloodbank.css">
+</head>
+<body>
+  <%- include('partials/header', { activePage: 'bloodbank' }) %>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Blood Bank Inventory</h1>
+      <p class="lead">Real time blood supply across all locations.</p>
+    </div>
+  </section>
+
+  <div class="alert-banner">
+    <span class="alert-ic">⚠</span>
+    <div class="alert-text">
+      <strong>Critical Blood Shortage Alert</strong>
+      <div class="sub">Immediate donation drives needed for these blood types. Emergency protocols activated.</div>
+    </div>
+  </div>
+
+  <section class="blood-inventory">
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">O-</div>
+        <div class="blood-sub">Universal Donor</div>
+      </div>
+      <div class="stock">Stock Level <strong>45/100 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag danger">Very High Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">O+</div>
+        <div class="blood-sub">Most Common</div>
+      </div>
+      <div class="stock">Stock Level <strong>78/120 units</strong></div>
+      <div class="tags">
+        <span class="tag good">Good</span>
+        <span class="tag high">High Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">A-</div>
+        <div class="blood-sub">A Types</div>
+      </div>
+      <div class="stock">Stock Level <strong>23/80 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag medium">Medium Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">A+</div>
+        <div class="blood-sub">A+ Recipients</div>
+      </div>
+      <div class="stock">Stock Level <strong>65/100 units</strong></div>
+      <div class="tags">
+        <span class="tag good">Good</span>
+        <span class="tag medium">Medium Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">B-</div>
+        <div class="blood-sub">B Types</div>
+      </div>
+      <div class="stock">Stock Level <strong>18/60 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag medium">Medium Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">B+</div>
+        <div class="blood-sub">B+ Recipients</div>
+      </div>
+      <div class="stock">Stock Level <strong>42/80 units</strong></div>
+      <div class="tags">
+        <span class="tag good">Good</span>
+        <span class="tag low-demand">Low Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">AB-</div>
+        <div class="blood-sub">AB- Recipients</div>
+      </div>
+      <div class="stock">Stock Level <strong>12/40 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag medium">Medium Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">AB+</div>
+        <div class="blood-sub">Universal Recipient</div>
+      </div>
+      <div class="stock">Stock Level <strong>28/60 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag low-demand">Low Demand</span>
+      </div>
+    </article>
+  </section>
+
+  <section class="bottom-section">
+    <div class="location-status">
+      <h2>Location Status</h2>
+      <p class="small">Current needs by location</p>
+
+      <div class="location-card">
+        <div class="loc-head">
+          <div>Downtown Medical Center</div>
+          <div class="urgent-pill">2 Urgent</div>
+        </div>
+        <div class="loc-address">123 Main St</div>
+        <div class="loc-needed"><strong>Urgent blood types needed:</strong> O-, A-</div>
+      </div>
+
+      <div class="location-card">
+        <div class="loc-head">
+          <div>Westside Hospital</div>
+          <div class="urgent-pill">2 Urgent</div>
+        </div>
+        <div class="loc-address">456 Oak Ave</div>
+        <div class="loc-needed"><strong>Urgent blood types needed:</strong> O-, B-</div>
+      </div>
+
+      <div class="location-card">
+        <div class="loc-head">
+          <div>Central Blood Bank</div>
+          <div class="urgent-pill">1 Urgent</div>
+        </div>
+        <div class="loc-address">789 Pine St</div>
+        <div class="loc-needed"><strong>Urgent blood types needed:</strong> O-</div>
+      </div>
+
+      <div class="location-card">
+        <div class="loc-head">
+          <div>University Hospital</div>
+          <div class="urgent-pill">2 Urgent</div>
+        </div>
+        <div class="loc-address">321 College Rd</div>
+        <div class="loc-needed"><strong>Urgent blood types needed:</strong> A-, AB-</div>
+      </div>
+    </div>
+
+    <div class="statistics">
+      <h2>Today's Statistics</h2>
+      <p class="small">Real-time donation and distribution data</p>
+
+      <div class="stats-grid">
+        <div class="stat stat-green">
+          <div class="num">127</div>
+          <div class="label">Units Collected</div>
+        </div>
+        <div class="stat stat-blue">
+          <div class="num">89</div>
+          <div class="label">Units Distributed</div>
+        </div>
+        <div class="stat stat-purple">
+          <div class="num">42</div>
+          <div class="label">Active Donors</div>
+        </div>
+        <div class="stat stat-orange">
+          <div class="num">15</div>
+          <div class="label">Emergency Requests</div>
+        </div>
+      </div>
+
+      <h3>This Week's Trend</h3>
+      <ul class="trend">
+        <li>Monday <span class="trend-green">+75%</span></li>
+        <li>Tuesday <span class="trend-green">+60%</span></li>
+        <li>Wednesday <span class="trend-orange">+45%</span></li>
+        <li>Today <span class="trend-red">+30%</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>
+

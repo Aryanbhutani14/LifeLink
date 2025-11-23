@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emergency Requests - LifeLink</title>
+  <link rel="stylesheet" href="/emergency.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <%- include('partials/header', { activePage: 'emergency' }) %>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>🚨 Emergency Requests</h1>
+    <p class="lead">These are critical cases that need urgent attention. Please respond if you can help.</p>
+  </section>
+
+  <!-- Emergency Hotline -->
+  <section class="hotline">
+    <h2>📞 Emergency Hotline</h2>
+    <p>If you or someone you know is in a life-threatening situation, call us immediately.</p>
+    <a href="tel:1800-BLOOD-NOW" class="btn call-btn">Call 1-800-BLOOD-NOW</a>
+  </section>
+
+  <!-- Emergency Cards -->
+  <section class="emergency-cards">
+    <div class="card">
+      <h3>Patient: Ramesh, 45</h3>
+      <p><strong>Blood Type:</strong> O+</p>
+      <p><strong>Location:</strong> AIIMS Hospital, Delhi</p>
+      <p class="urgent">Needed: Within 4 hours</p>
+      <a href="/donation" class="btn respond">Respond Now</a>
+    </div>
+
+    <div class="card">
+      <h3>Patient: Aditi, 12</h3>
+      <p><strong>Blood Type:</strong> A-</p>
+      <p><strong>Location:</strong> Fortis Hospital, Mumbai</p>
+      <p class="urgent">Needed: Immediate</p>
+      <a href="/donation" class="btn respond">Respond Now</a>
+    </div>
+
+    <div class="card">
+      <h3>Patient: Sameer, 30</h3>
+      <p><strong>Blood Type:</strong> B+</p>
+      <p><strong>Location:</strong> Apollo Hospital, Bangalore</p>
+      <p class="urgent">Needed: Within 6 hours</p>
+      <a href="/donation" class="btn respond">Respond Now</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>
+

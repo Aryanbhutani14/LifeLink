@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeLink - Blood Donation</title>
+  <link rel="stylesheet" href="/home.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <%- include('partials/header', { activePage: 'home' }) %>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Save Lives Through <span class="highlight">Blood Donation</span></h1>
+      <p>
+        Connect donors with those in need. Every donation can save up to three lives.
+        Join our community of heroes making a difference one drop at a time.
+      </p>
+      <div class="hero-buttons">
+        <a href="/donation" class="btn primary">Become a Donor</a>
+        <a href="/request" class="btn secondary">Request Blood</a>
+      </div>
+      <div class="stats">
+        <div><strong>10,000+</strong><br>Lives Saved</div>
+        <div><strong>5,000+</strong><br>Active Donors</div>
+        <div><strong>&lt; 2 hours</strong><br>Emergency Response</div>
+        <div><strong>50+</strong><br>Locations</div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="/image.png" alt="Blood Donation">
+      <div class="next-donation">❤ Next donation <br><span>Available now</span></div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Register</h3>
+        <p>Sign up as a donor and create your profile in minutes.</p>
+      </div>
+      <div class="step">
+        <h3>2. Donate</h3>
+        <p>Visit our nearest center and donate blood safely under expert care.</p>
+      </div>
+      <div class="step">
+        <h3>3. Save Lives</h3>
+        <p>Your single donation can save up to three lives instantly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Donate -->
+  <section class="why-donate">
+    <h2>Why Donate Blood?</h2>
+    <div class="benefits">
+      <div class="card">
+        <h3>Community Impact</h3>
+        <p>Every drop donated helps save lives and strengthen communities.</p>
+      </div>
+      <div class="card">
+        <h3>Health Benefits</h3>
+        <p>Regular donors often enjoy better heart health and reduced disease risks.</p>
+      </div>
+      <div class="card">
+        <h3>Emergency Supply</h3>
+        <p>Your donation ensures blood is available during critical emergencies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>What Our Donors Say</h2>
+    <div class="testimonial-cards">
+      <div class="testimonial">
+        <p>"Donating blood was the easiest way for me to give back. I feel proud every time."</p>
+        <span>- Rahul, Regular Donor</span>
+      </div>
+      <div class="testimonial">
+        <p>"My mother needed blood urgently. Thanks to LifeLink, she got it within an hour."</p>
+        <span>- Aditi, Recipient</span>
+      </div>
+      <div class="testimonial">
+        <p>"The process was smooth, and the staff made me feel comfortable. Highly recommend."</p>
+        <span>- Sameer, First-time Donor</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call To Action Banner -->
+  <section class="cta-banner">
+    <h2>Be Someone's Lifeline Today</h2>
+    <p>Join thousands of donors making a difference. It only takes a few minutes to save lives.</p>
+    <a href="/donation" class="btn primary">Donate Now</a>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>
+

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donor Registration</title>
+  <link rel="stylesheet" href="donation.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">❤ LifeLink</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="donation.html">Donate Blood</a></li>
+        <li><a href="request.html">Request Blood</a></li>
+        <li><a href="bloodbank.html">Blood Bank</a></li>
+        <li><a href="emergency.html">Emergency</a></li>
+      </ul>
+    </nav>
+    <div class="profile" >
+      <span class="circle"><a href="profile.html">A</a></span>
+      <span class="name"><a href="profile.html">Name</a></span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Become a Blood Donor</h1>
+    <p>Join thousand of heroes saving lives through blood donation</p>
+  </section>
+
+  <!-- Form Section -->
+  <section class="form-container">
+    <h2>Donor Registration Form</h2>
+    <p>Please fill out all required information to register as a blood donor</p>
+
+    <form>
+      <!-- Personal Info -->
+      <h3>Personal Information</h3>
+      <div class="two-columns">
+        <input type="text" placeholder="Full Name*" required>
+        <input type="number" placeholder="Age*" required>
+      </div>
+      <div class="two-columns">
+        <input type="email" placeholder="Email*" required>
+        <input type="tel" placeholder="Phone Number*" required>
+      </div>
+
+      <!-- Medical Info -->
+      <h3>Medical Information</h3>
+      <div class="two-columns">
+        <input type="text" placeholder="Blood Type*" required>
+        <input type="number" placeholder="Weight*" required>
+      </div>
+      <input type="date" placeholder="Last Blood Donation Date">
+      <input type="text" placeholder="Medical History & Medications">
+
+      <!-- Location and Emergency -->
+      <h3>Location and Emergency Contact</h3>
+      <input type="text" placeholder="Address*" required>
+      <input type="text" placeholder="Emergency Contact* (Name & Phone No.)" required>
+
+      <!-- Checkbox -->
+      <label class="checkbox">
+        <input type="checkbox" required>
+        I agree to the terms and conditions, privacy policy, and confirm that all the information
+        provided is accurate. I understand that I will be contacted for medical screening before donation.
+      </label>
+
+      <!-- Submit -->
+      <button type="submit" class="btn-submit">Register as a Donor</button>
+    </form>
+  </section>
+
+  <!-- Footer (copied from home page) -->
+  <footer>
+    <div class="footer-container">
+      <!-- Left -->
+      <div class="footer-left">
+        <h2>❤ LifeLink</h2>
+        <p>
+          Connecting blood donors with those in need. Every donation saves lives and
+          builds stronger, healthier communities.
+        </p>
+        <a href="donation.html" class="btn donate">Donate Now</a>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="donation.html">Become a Donor</a></li>
+          <li><a href="request.html">Request Blood</a></li>
+          <li><a href="bloodbank.html">Blood Inventory</a></li>
+          <li><a href="emergency.html">Emergency Requests</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-contact">
+        <h4>Contact & Support</h4>
+        <ul>
+          <li>📞 <strong>Emergency Hotline:</strong> 1-800-BLOOD-NOW <br><small>Available 24/7</small></li>
+          <li>🏢 <strong>Main Office:</strong> 123 Healthcare Ave, Medical District <br><small>Open Mon-Fri 8AM-6PM</small></li>
+          <li>📧 <strong>Email:</strong> support@bloodconnect.org <br><small>Response within 24h</small></li>
+          <li>⚡ <strong>Emergency Response:</strong> Avg time &lt; 2 hours <br><small>Connecting donors nationwide</small></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 LifeLink. All rights reserved. Saving lives through community connection.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a> | 
+        <a href="#">Medical Guidelines</a>
+      </div>
+    </div>
+  </footer>
+  <script src="donor.js"></script>
+</body>
+</html>

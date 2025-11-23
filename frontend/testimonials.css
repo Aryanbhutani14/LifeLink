@@ -1,0 +1,100 @@
+/* ----------- BASIC RESET ----------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+}
+
+/* ----------- NAVBAR ----------- */
+.navbar {
+  display: flex;
+  justify-content: center;     /* center menu */
+  align-items: center;
+  padding: 18px 40px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: relative;          /* for absolute positions */
+}
+
+.navbar .logo {
+  position: absolute;
+  left: 40px;                  /* keep logo left */
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #e63946;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 35px;                   /* spacing between menu */
+}
+
+.navbar nav a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #333;
+  font-size: 1rem;
+}
+
+.navbar nav a:hover {
+  color: #e63946;
+}
+
+/* ----------- TESTIMONIAL SECTION ----------- */
+.testimonial-section {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* ----------- SLIDER ----------- */
+.slider {
+  overflow: hidden;
+  background: #fff;
+  padding: 30px 0;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(300px * 10);
+  animation: scroll 25s linear infinite;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ----------- CARDS ----------- */
+.testimonial-card {
+  background: #ffe7e7;
+  width: 260px;
+  margin: 0 15px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 7px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  border-bottom: 4px solid #e63946;
+}
+
+.testimonial-card h3 {
+  font-size: 1.2rem;
+  color: #e63946;
+  margin-bottom: 10px;
+}
+
+.testimonial-card p {
+  color: #444;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}

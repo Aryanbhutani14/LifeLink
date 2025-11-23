@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Blood</title>
+  <link rel="stylesheet" href="/request.css">
+</head>
+<body>
+  <%- include('partials/header', { activePage: 'request' }) %>
+
+  <section class="hero">
+    <h1>Request Blood Urgently</h1>
+    <p>Submit your request and get connected with donors quickly</p>
+  </section>
+
+  <section class="form-container">
+    <h2>Blood Request Form</h2>
+    <p>Please fill out all required information to request blood</p>
+
+    <form>
+      <h3>Patient Information</h3>
+      <div class="two-columns">
+        <input type="text" placeholder="Patient Name*" required>
+        <input type="number" placeholder="Patient Age*" required>
+      </div>
+      <div class="two-columns">
+        <input type="text" placeholder="Blood Type Required (e.g. A+)*" required>
+        <input type="number" placeholder="Units Needed*" required>
+      </div>
+      <input type="text" placeholder="Hospital Name & Department*" required>
+      <input type="text" placeholder="Hospital Address*" required>
+
+      <h3>Requester Information</h3>
+      <div class="two-columns">
+        <input type="text" placeholder="Requester Name*" required>
+        <input type="tel" placeholder="Requester Phone Number*" required>
+      </div>
+      <input type="email" placeholder="Requester Email*" required>
+      <input type="text" placeholder="Relationship to Patient*" required>
+
+      <h3>Urgency Details</h3>
+      <input type="date" placeholder="Required By Date*" required>
+      <textarea placeholder="Additional Notes (Condition, Doctor's Contact, etc.)"></textarea>
+
+      <label class="checkbox">
+        <input type="checkbox" required>
+        I confirm that the above request is genuine and understand that it will be verified by hospital staff and donors.
+      </label>
+
+      <button type="submit" class="btn-submit">Submit Blood Request</button>
+    </form>
+  </section>
+
+  <%- include('partials/footer') %>
+  <script src="/request.js"></script>
+</body>
+</html>
+

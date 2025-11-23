@@ -1,0 +1,16 @@
+<header>
+  <nav class="navbar">
+    <div class="logo">❤ LifeLink</div>
+    <ul class="nav-links">
+      <li><a href="/home" <%= typeof activePage !== 'undefined' && activePage === 'home' ? 'class="active"' : '' %>>Home</a></li>
+      <li><a href="/donation" <%= typeof activePage !== 'undefined' && activePage === 'donation' ? 'class="active"' : '' %>>Donate Blood</a></li>
+      <li><a href="/request" <%= typeof activePage !== 'undefined' && activePage === 'request' ? 'class="active"' : '' %>>Request Blood</a></li>
+      <li><a href="/bloodbank" <%= typeof activePage !== 'undefined' && activePage === 'bloodbank' ? 'class="active"' : '' %>>Blood Bank</a></li>
+      <li><a href="/emergency" <%= typeof activePage !== 'undefined' && activePage === 'emergency' ? 'class="active"' : '' %>>Emergency</a></li>
+    </ul>
+    <div class="profile">
+      <a href="/profile" class="avatar"><%= typeof userInitial !== 'undefined' ? userInitial : 'U' %></a>
+      <a href="/profile"><span><%= typeof userName !== 'undefined' ? userName : 'User' %><% if (typeof userRole !== 'undefined' && userRole) { %><br><small><%= userRole %></small><% } %></span></a>
+    </div>
+  </nav>
+</header>

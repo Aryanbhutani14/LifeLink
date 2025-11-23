@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donor Registration</title>
+  <link rel="stylesheet" href="/donation.css">
+</head>
+<body>
+  <%- include('partials/header', { activePage: 'donation' }) %>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Become a Blood Donor</h1>
+    <p>Join thousand of heroes saving lives through blood donation</p>
+  </section>
+
+  <!-- Form Section -->
+  <section class="form-container">
+    <h2>Donor Registration Form</h2>
+    <p>Please fill out all required information to register as a blood donor</p>
+
+    <form>
+      <!-- Personal Info -->
+      <h3>Personal Information</h3>
+      <div class="two-columns">
+        <input type="text" placeholder="Full Name*" required>
+        <input type="number" placeholder="Age*" required>
+      </div>
+      <div class="two-columns">
+        <input type="email" placeholder="Email*" required>
+        <input type="tel" placeholder="Phone Number*" required>
+      </div>
+
+      <!-- Medical Info -->
+      <h3>Medical Information</h3>
+      <div class="two-columns">
+        <input type="text" placeholder="Blood Type*" required>
+        <input type="number" placeholder="Weight*" required>
+      </div>
+      <input type="date" placeholder="Last Blood Donation Date">
+      <input type="text" placeholder="Medical History & Medications">
+
+      <!-- Location and Emergency -->
+      <h3>Location and Emergency Contact</h3>
+      <input type="text" placeholder="Address*" required>
+      <input type="text" placeholder="Emergency Contact* (Name & Phone No.)" required>
+
+      <!-- Checkbox -->
+      <label class="checkbox">
+        <input type="checkbox" required>
+        I agree to the terms and conditions, privacy policy, and confirm that all the information
+        provided is accurate. I understand that I will be contacted for medical screening before donation.
+      </label>
+
+      <!-- Submit -->
+      <button type="submit" class="btn-submit">Register as a Donor</button>
+    </form>
+  </section>
+
+  <%- include('partials/footer') %>
+  <script src="/donor.js"></script>
+</body>
+</html>
+

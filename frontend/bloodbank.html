@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blood Bank Inventory - LifeLink</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="bloodbank.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">❤ LifeLink</div>
+
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="donation.html">Donate Blood</a></li>
+        <li><a href="request.html">Request Blood</a></li>
+        <li><a href="bloodbank.html" class="active">Blood Bank</a></li>
+        <li><a href="emergency.html">Emergency</a></li>
+      </ul>
+
+      <div class="profile">
+        <div class="avatar">A</div>
+        <span>Admin<br><small>Manager</small></span>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Blood Bank Inventory</h1>
+      <p class="lead">Real time blood supply across all locations.</p>
+    </div>
+  </section>
+
+  <div class="alert-banner">
+    <span class="alert-ic">⚠</span>
+    <div class="alert-text">
+      <strong>Critical Blood Shortage Alert</strong>
+      <div class="sub">Immediate donation drives needed for these blood types. Emergency protocols activated.</div>
+    </div>
+  </div>
+
+  <section class="blood-inventory">
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">O-</div>
+        <div class="blood-sub">Universal Donor</div>
+      </div>
+      <div class="stock">Stock Level <strong>45/100 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag danger">Very High Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">O+</div>
+        <div class="blood-sub">Most Common</div>
+      </div>
+      <div class="stock">Stock Level <strong>78/120 units</strong></div>
+      <div class="tags">
+        <span class="tag good">Good</span>
+        <span class="tag high">High Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">A-</div>
+        <div class="blood-sub">A Types</div>
+      </div>
+      <div class="stock">Stock Level <strong>23/80 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag medium">Medium Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">A+</div>
+        <div class="blood-sub">A+ Recipients</div>
+      </div>
+      <div class="stock">Stock Level <strong>65/100 units</strong></div>
+      <div class="tags">
+        <span class="tag good">Good</span>
+        <span class="tag medium">Medium Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">B-</div>
+        <div class="blood-sub">B Types</div>
+      </div>
+      <div class="stock">Stock Level <strong>18/60 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag medium">Medium Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">B+</div>
+        <div class="blood-sub">B+ Recipients</div>
+      </div>
+      <div class="stock">Stock Level <strong>42/80 units</strong></div>
+      <div class="tags">
+        <span class="tag good">Good</span>
+        <span class="tag low-demand">Low Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">AB-</div>
+        <div class="blood-sub">AB- Recipients</div>
+      </div>
+      <div class="stock">Stock Level <strong>12/40 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag medium">Medium Demand</span>
+      </div>
+    </article>
+
+    <article class="blood-card">
+      <div class="card-head">
+        <div class="blood-type">AB+</div>
+        <div class="blood-sub">Universal Recipient</div>
+      </div>
+      <div class="stock">Stock Level <strong>28/60 units</strong></div>
+      <div class="tags">
+        <span class="tag low">Low</span>
+        <span class="tag low-demand">Low Demand</span>
+      </div>
+    </article>
+  </section>
+
+  <section class="bottom-section">
+    <div class="location-status">
+      <h2>Location Status</h2>
+      <p class="small">Current needs by location</p>
+
+      <div class="location-card">
+        <div class="loc-head">
+          <div>Downtown Medical Center</div>
+          <div class="urgent-pill">2 Urgent</div>
+        </div>
+        <div class="loc-address">123 Main St</div>
+        <div class="loc-needed"><strong>Urgent blood types needed:</strong> O-, A-</div>
+      </div>
+
+      <div class="location-card">
+        <div class="loc-head">
+          <div>Westside Hospital</div>
+          <div class="urgent-pill">2 Urgent</div>
+        </div>
+        <div class="loc-address">456 Oak Ave</div>
+        <div class="loc-needed"><strong>Urgent blood types needed:</strong> O-, B-</div>
+      </div>
+
+      <div class="location-card">
+        <div class="loc-head">
+          <div>Central Blood Bank</div>
+          <div class="urgent-pill">1 Urgent</div>
+        </div>
+        <div class="loc-address">789 Pine St</div>
+        <div class="loc-needed"><strong>Urgent blood types needed:</strong> O-</div>
+      </div>
+
+      <div class="location-card">
+        <div class="loc-head">
+          <div>University Hospital</div>
+          <div class="urgent-pill">2 Urgent</div>
+        </div>
+        <div class="loc-address">321 College Rd</div>
+        <div class="loc-needed"><strong>Urgent blood types needed:</strong> A-, AB-</div>
+      </div>
+    </div>
+
+    <div class="statistics">
+      <h2>Today's Statistics</h2>
+      <p class="small">Real-time donation and distribution data</p>
+
+      <div class="stats-grid">
+        <div class="stat stat-green">
+          <div class="num">127</div>
+          <div class="label">Units Collected</div>
+        </div>
+        <div class="stat stat-blue">
+          <div class="num">89</div>
+          <div class="label">Units Distributed</div>
+        </div>
+        <div class="stat stat-purple">
+          <div class="num">42</div>
+          <div class="label">Active Donors</div>
+        </div>
+        <div class="stat stat-orange">
+          <div class="num">15</div>
+          <div class="label">Emergency Requests</div>
+        </div>
+      </div>
+
+      <h3>This Week's Trend</h3>
+      <ul class="trend">
+        <li>Monday <span class="trend-green">+75%</span></li>
+        <li>Tuesday <span class="trend-green">+60%</span></li>
+        <li>Wednesday <span class="trend-orange">+45%</span></li>
+        <li>Today <span class="trend-red">+30%</span></li>
+      </ul>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <h2>❤ LifeLink</h2>
+        <p>
+          Connecting blood donors with those in need. Every donation saves lives and
+          builds stronger, healthier communities.
+        </p>
+        <a href="#" class="btn donate">Donate Now</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="donation.html">Become a Donor</a></li>
+          <li><a href="request.html">Request Blood</a></li>
+          <li><a href="bloodbank.html">Blood Inventory</a></li>
+          <li><a href="emergency.html">Emergency Requests</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact & Support</h4>
+        <ul>
+          <li>📞 <strong>Emergency Hotline:</strong> 1-800-BLOOD-NOW <br><small>Available 24/7</small></li>
+          <li>🏢 <strong>Main Office:</strong> 123 Healthcare Ave, Medical District <br><small>Open Mon-Fri 8AM-6PM</small></li>
+          <li>📧 <strong>Email:</strong> support@bloodconnect.org <br><small>Response within 24h</small></li>
+          <li>⚡ <strong>Emergency Response:</strong> Avg time &lt; 2 hours <br><small>Connecting donors nationwide</small></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 LifeLink. All rights reserved. Saving lives through community connection.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a> | 
+        <a href="#">Medical Guidelines</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

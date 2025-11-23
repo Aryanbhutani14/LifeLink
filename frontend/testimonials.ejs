@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LifeLink | Testimonials</title>
+  <link rel="stylesheet" href="/testimonials.css" />
+</head>
+<body>
+  <%- include('partials/header', { activePage: 'testimonials' }) %>
+
+  <section class="testimonial-section">
+    <h2 class="title">What People Say About LifeLink</h2>
+
+    <div class="slider">
+      <div class="slide-track">
+
+        <!-- CARD 1 -->
+        <div class="testimonial-card">
+          <img src="https://i.pravatar.cc/120?img=1" class="avatar" />
+          <h3>Aryan Sharma</h3>
+          <p>"LifeLink helped us find rare blood within minutes. Truly lifesaving!"</p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="testimonial-card">
+          <img src="https://i.pravatar.cc/120?img=5" class="avatar" />
+          <h3>Neha Patel</h3>
+          <p>"Amazing platform for blood donation. Smooth and quick process!"</p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="testimonial-card">
+          <img src="https://i.pravatar.cc/120?img=8" class="avatar" />
+          <h3>Rohit Verma</h3>
+          <p>"Found a donor in less than 10 minutes. Highly reliable!"</p>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="testimonial-card">
+          <img src="https://i.pravatar.cc/120?img=10" class="avatar" />
+          <h3>Srishti Goyal</h3>
+          <p>"The UI is beautiful and the service is exceptional. Loved it!"</p>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="testimonial-card">
+          <img src="https://i.pravatar.cc/120?img=12" class="avatar" />
+          <h3>Ankit Chaudhary</h3>
+          <p>"LifeLink is doing amazing work for society. Proud to be a donor!"</p>
+        </div>
+
+        <!-- DUPLICATE FOR INFINITE SCROLL -->
+        <div class="testimonial-card">
+          <img src="https://i.pravatar.cc/120?img=1" class="avatar" />
+          <h3>Aryan Sharma</h3>
+          <p>"LifeLink helped us find rare blood within minutes. Truly lifesaving!"</p>
+        </div>
+        <div class="testimonial-card">
+          <img src="https://i.pravatar.cc/120?img=5" class="avatar" />
+          <h3>Neha Patel</h3>
+          <p>"Amazing platform for blood donation. Smooth and quick process!"</p>
+        </div>
+        <div class="testimonial-card">
+          <img src="https://i.pravatar.cc/120?img=8" class="avatar" />
+          <h3>Rohit Verma</h3>
+          <p>"Found a donor in less than 10 minutes. Highly reliable!"</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>
+
